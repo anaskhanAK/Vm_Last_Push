@@ -53,9 +53,6 @@ const AddDiskModel = (props) => {
         document.body.classList.add("no_padding");
     }
 
-    function percentage(num, per) {
-        return (num / 100) * per;
-    }
 
     const mixed = () => {
         const N = 6;
@@ -65,7 +62,6 @@ const AddDiskModel = (props) => {
         console.log("The adjusted value is: " + result);
         return result
     }
-
 
     const saveDisks = () => {
         const ids = selectedItems

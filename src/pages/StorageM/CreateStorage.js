@@ -58,7 +58,9 @@ const CreateStorage = () => {
             totalIds.push(getId)
         }
         const totalValue = array.reduce((a, b) => a + b, 0)
-        console.log(totalValue)
+        console.log(totalValue, "totalValue")
+        console.log(array, "array")
+        console.log(totalIds, "totalIds")
         setTLi(array)
         setTotalDiskSize(totalValue)
         setTotalDiskIds(totalIds)
